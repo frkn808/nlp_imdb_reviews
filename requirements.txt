@@ -1,0 +1,64 @@
+
+# Commands Powershell
+    # venv mit Python 3.11
+        # py -3.11 -m venv .venv311
+        # .\.venv311\Scripts\Activate.ps1
+
+    # Pakete aus requirements.txt installieren
+        # pip install --upgrade pip
+        # pip install -r requirements.txt
+
+    # spaCy-Modelle
+        # python -m spacy download en_core_web_lg
+
+# ======================================
+# Core Scientific Stack
+# ======================================
+numpy==2.3.5
+pandas==2.3.3
+
+# ======================================
+# Machine Learning
+# ======================================
+scikit-learn==1.7.2
+
+# ======================================
+# NLP Tools
+# ======================================
+nltk==3.9.2
+spacy==3.8.11
+gensim==4.4.0
+vaderSentiment>=3.3.2
+
+# ======================================
+# Data loading / utilities
+# ======================================
+opendatasets==0.1.22
+
+# ======================================
+# Jupyter ecosystem
+# ======================================
+jupyter
+ipykernel
+
+# ======================================
+# Optional: Plots
+# ======================================
+matplotlib
+
+# ======================================
+# Models
+# ======================================
+pyldavis
+transformers
+datasets
+accelerate
+sentencepiece
+
+# ======================================
+# DataSource
+# ======================================
+kagglehub
+
+
+

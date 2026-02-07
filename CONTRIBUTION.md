@@ -1,0 +1,3 @@
+Jedes Teammitglied hat die Aufgaben der Übungen in einem eigenen Branch bearbeitet. Die Entwicklung erfolgte somit in getrennten Branches, jedoch standen wir während der Bearbeitung der Übungen in regelmäßigem Austausch, um Lösungsansätze, Ideen und offene Fragen gemeinsam zu diskutieren.
+
+Zum Abschluss haben wir den Branch ausgewählt, der insgesamt die beste und vollständigste Lösung enthielt, und diesen als Main-Branch für die finale Abgabe verwendet.

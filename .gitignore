@@ -1,0 +1,97 @@
+data/raw/IMDBDataset.csv
+# =============================
+# Python Bytecode / Cache
+# =============================
+__pycache__/
+*.py[cod]
+*$py.class
+
+# =============================
+# Virtual Environments
+# =============================
+.venv/
+.venv*/
+venv/
+env/
+ENV/
+*.env
+*.venv
+
+# Wenn du speziell .venv311 benutzt:
+.venv311/
+
+# =============================
+# VS Code
+# =============================
+.vscode/
+*.code-workspace
+
+# =============================
+# Jupyter Notebooks
+# =============================
+.ipynb_checkpoints/
+*.ipynb_bkp
+*.ipynb.tmp
+
+# =============================
+# Logs / Dumps
+# =============================
+*.log
+*.out
+*.err
+
+# =============================
+# Data files
+# =============================
+data/raw/**
+data/cache/**
+data/tmp/**
+data/models/**
+data/peek/**
+*.csv~
+*.tmp
+*.bak
+
+# =============================
+# OS / Editor Files
+# =============================
+.DS_Store
+Thumbs.db
+
+# =============================
+# Python Tools / Build
+# =============================
+build/
+dist/
+site/
+wheelhouse/
+*.egg-info/
+*.egg
+.eggs/
+
+# =============================
+# dotenv / Secrets
+# =============================
+.env
+.env.*
+*.secret
+secrets.json
+
+# =============================
+# __pyinstaller__
+# =============================
+*.spec
+
+# =============================
+# Local Jupyter Kernel Metadata
+# =============================
+.ipynb_checkpoints
+.jupyter/
+.jupyter/*
+
+# =============================
+# Pycharm
+# =============================
+.idea/
+*.iml
+

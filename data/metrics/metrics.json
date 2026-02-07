@@ -1,0 +1,17 @@
+{
+    "nb_accuracy_bow": 0.8308,
+    "nb_accuracy_bow_no_stop": 0.8308,
+    "nb_accuracy_bow_with_stop": 0.8086,
+    "mlp_accuracy_bow": 0.8662,
+    "mlp_accuracy_bow_no_stop": 0.8662,
+    "mlp_accuracy_bow_with_stop": 0.8672,
+    "mlp_accuracy_embeddings": 0.8617,
+    "mlp_accuracy_embeddings_no_stop": 0.8617,
+    "mlp_accuracy_embeddings_with_stop": 0.86,
+    "best_coherence_value": 0.37362047137365567,
+    "best_topics": 15,
+    "best_coherence_value_no_stop": 0.37362047137365567,
+    "best_coherence_value_with_stop": 0.35551667067945114,
+    "best_topics_no_stop": 15,
+    "best_topics_with_stop": 20
+}
